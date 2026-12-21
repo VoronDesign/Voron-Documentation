@@ -37,7 +37,7 @@ has_children: true
 
 ### Gantry Assembly
 
-* The gantry can be assembled and belted before you install it in the frame. Measure the outer width of the gantry before tightening to make sure it is correct
+* On a Voron V2, the gantry can be assembled and belted before you install it in the frame. Measure the outer width of the gantry before tightening to make sure it is correct. For the Trident and V0, follow the gantry assembly sequence in the model's build manual below.
 * Routing the belt in the a/b drives looks tricky, but there are several ways to ease this:
 	* Fix something stiff like a cable tie or some wire to the end of the belt to help with routing
 	* Use dental picks to guide the belt
